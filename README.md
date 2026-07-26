@@ -10,20 +10,43 @@ device**, with one-tap backup/transfer via an export file.
 
 ## Features
 
-- **Quick logging** built for the gym — big touch targets, numeric keypads,
-  exercise name autocomplete from your history, and "carry over" placeholders
-  so logging your next set is one tap.
-- **Sessions by day** — flip between days, edit anything, add session notes.
+- **Set-by-set logging built for the rack** — each set is a row you fill and
+  then tick off. The tick is a 38px target, the numeric fields open the number
+  pad, and every new set is pre-filled from the set before it.
+- **Rest timer** that starts the moment you complete a set, with a countdown
+  ring, `+15s`, and skip. Configurable (off / 60s / 90s / 2m / 3m).
+- **Last time, inline** — every set row shows what you did for that same set
+  last session, so progressive overload needs no mental arithmetic.
+- **Live session summary** — exercises, sets done vs. planned, and running
+  volume, with a progress bar that turns green when the day is finished.
+- **Program-aware** — load any day from your 86-week training plan with its
+  set/rep/tempo targets instead of retyping exercise names.
 - **Trends** — per-exercise charts for estimated 1‑rep‑max (Epley), top-set
-  weight, and total volume, plus automatic **personal records**.
-- **Body-weight tracking** with its own trend chart.
+  weight, and total volume, with hover crosshair and readouts, plus automatic
+  **personal records** and body-weight tracking.
 - **History** with totals (sessions, exercises, sets, volume).
-- **lb / kg** display toggle.
+- **Dark and light themes**, each with its own hand-picked palette rather than
+  an inverted one, plus **lb / kg** display units.
+- **Adapts to the screen** — a thumb-reachable bottom tab bar on the phone; a
+  sidebar and two-column boards on the desktop.
 - **Backup & transfer** — export your data to a JSON file and import it on
   another device (merge or replace).
-- **Program-aware** — load any day from your 86-week training plan with its
-  set/rep/tempo targets, instead of retyping exercise names.
 - **Offline-first PWA** — installable, works with no signal.
+
+## Design notes
+
+- **Tokens over hard-coded values.** Color, spacing, radius, elevation, and
+  motion all live as CSS custom properties at the top of `css/styles.css`;
+  the light theme reassigns those tokens instead of overriding components.
+- **Chart colors are validated, not eyeballed.** The four series steps pass
+  lightness-band, chroma, colorblind-separation, normal-vision, and contrast
+  checks against both the dark and light chart surfaces.
+- **Charts draw in real pixels** (measured per container, redrawn on resize)
+  rather than scaling a fixed `viewBox`, so axis text stays crisp at any width.
+  Each is a single series, so the card title identifies it and no legend box is
+  needed; a visually hidden table mirrors the data for screen readers.
+- **No emoji in the UI.** `js/icons.js` is a 24px, 1.75-stroke line set that
+  inherits `currentColor`, so icons match text weight and theme everywhere.
 
 ## Training program
 
@@ -31,7 +54,7 @@ This repo's Markdown plan (`Workout Tracker - Block #N ... .md`, 86 weeks) is
 parsed into `data/program.json` so you can pull a prescribed day straight into
 the logger:
 
-1. On the **Log** tab, tap **📋 Load a day from your program**.
+1. On the **Log** tab, tap **Load a day from your program**.
 2. Pick the **week** and **session** (e.g. *Monday – 5x10 – Day 1*).
 3. The day's exercises are added with their **set/rep/tempo targets**, and each
    shows what you lifted **last time** — just fill in weight and reps.
@@ -107,10 +130,12 @@ nothing leaves your phone or computer. That means:
 ## Project structure
 
 ```
-index.html              app shell + bottom tab navigation
-css/styles.css          mobile-first dark theme
-js/db.js                data layer (localStorage) + analytics  ← swap for sync later
-js/charts.js            tiny dependency-free SVG line chart
+index.html              app shell: nav, app bar, rest timer, toast
+css/styles.css          design tokens + every component; dark and light themes
+js/icons.js             inline SVG icon set (24px grid, currentColor)
+js/db.js                data layer (localStorage) + analytics
+js/charts.js            dependency-free SVG line chart with a hover layer
+js/sync.js              optional private-Gist sync across devices
 js/app.js               views + hash router (Log / History / Trends / Data)
 manifest.webmanifest    PWA manifest
 sw.js                   service worker (offline caching)

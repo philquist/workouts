@@ -1,9 +1,10 @@
 /* Service worker — offline caching for the Workout Log PWA. */
-const CACHE = 'workoutlog-v3';
+const CACHE = 'workoutlog-v4';
 const ASSETS = [
   './',
   './index.html',
   './css/styles.css',
+  './js/icons.js',
   './js/db.js',
   './js/charts.js',
   './js/sync.js',
