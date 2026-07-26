@@ -10,7 +10,7 @@ import os, struct, zlib
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ICONS = os.path.join(ROOT, "icons")
 
-BG = (15, 17, 21, 255)        # #0f1115
+BG = (10, 11, 13, 255)        # #0a0b0d — matches the app background
 ACCENT = (91, 140, 255, 255)  # #5b8cff
 PLATE = (232, 234, 240, 255)  # #e8eaf0
 CLEAR = (0, 0, 0, 0)

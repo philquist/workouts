@@ -2,10 +2,12 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, maximum-scale=1.0, user-scalable=no" />
-  <meta name="theme-color" content="#0f1115" />
-  <meta name="description" content="Log your gym workouts and track your strength trends." />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0a0b0d" media="(prefers-color-scheme: dark)" />
+  <meta name="theme-color" content="#f4f6f9" media="(prefers-color-scheme: light)" />
+  <meta name="description" content="Log your lifts at the rack and track your strength trends — fast, offline, and private." />
   <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="apple-mobile-web-app-title" content="Workouts" />
   <title>Workout Log</title>
@@ -13,24 +15,58 @@
   <link rel="icon" href="icons/icon-192.png" />
   <link rel="apple-touch-icon" href="icons/icon-192.png" />
   <link rel="stylesheet" href="css/styles.css" />
+  <script>
+    // Apply the saved theme before first paint so there is no flash of the
+    // wrong palette on load.
+    try {
+      var t = localStorage.getItem('workoutlog.theme');
+      if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
+    } catch (e) {}
+  </script>
 </head>
 <body>
-  <header class="appbar">
-    <h1 id="view-title">Today</h1>
-    <button id="install-btn" class="ghost-btn" hidden>Install</button>
-  </header>
-
-  <main id="app"><!-- views render here --></main>
-
-  <nav class="tabbar" role="navigation" aria-label="Main">
-    <a href="#/log"     class="tab" data-tab="log">     <span class="tab-ico">🏋️</span><span>Log</span></a>
-    <a href="#/history" class="tab" data-tab="history"> <span class="tab-ico">📒</span><span>History</span></a>
-    <a href="#/trends"  class="tab" data-tab="trends">  <span class="tab-ico">📈</span><span>Trends</span></a>
-    <a href="#/data"    class="tab" data-tab="data">    <span class="tab-ico">⚙️</span><span>Data</span></a>
+  <nav class="nav" aria-label="Main">
+    <div class="nav-brand">
+      <span class="mark" data-icon="dumbbell" data-size="19"></span>
+      <span>Workout Log</span>
+    </div>
+    <a href="#/log" class="tab" data-tab="log"><span data-icon="dumbbell"></span><span>Log</span></a>
+    <a href="#/history" class="tab" data-tab="history"><span data-icon="history"></span><span>History</span></a>
+    <a href="#/trends" class="tab" data-tab="trends"><span data-icon="trend"></span><span>Trends</span></a>
+    <a href="#/data" class="tab" data-tab="data"><span data-icon="settings"></span><span>Data</span></a>
   </nav>
+
+  <div class="content">
+    <header class="appbar" id="appbar">
+      <div class="appbar-in">
+        <h1 id="view-title">Today</h1>
+        <div class="appbar-actions">
+          <button id="theme-btn" class="icon-btn" aria-label="Switch theme" title="Switch theme"></button>
+          <button id="install-btn" class="btn btn-sm btn-primary" hidden>Install</button>
+        </div>
+      </div>
+    </header>
+
+    <main id="app"><!-- views render here --></main>
+  </div>
+
+  <!-- Rest timer: floats above the tab bar while a set is resting -->
+  <div id="rest" class="rest" role="status" aria-live="polite" hidden>
+    <svg class="rest-ring" viewBox="0 0 36 36" aria-hidden="true">
+      <circle class="track" cx="18" cy="18" r="15.5"></circle>
+      <circle class="bar" cx="18" cy="18" r="15.5" stroke-dasharray="97.4" stroke-dashoffset="0"></circle>
+    </svg>
+    <div class="rest-info">
+      <div class="rest-time" id="rest-time">1:30</div>
+      <div class="rest-label" id="rest-label">Rest</div>
+    </div>
+    <button class="btn btn-sm btn-quiet" id="rest-add">+15s</button>
+    <button class="btn btn-sm" id="rest-skip">Skip</button>
+  </div>
 
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
+  <script src="js/icons.js"></script>
   <script src="js/db.js"></script>
   <script src="js/charts.js"></script>
   <script src="js/sync.js"></script>

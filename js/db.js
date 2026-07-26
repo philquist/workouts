@@ -172,6 +172,7 @@
       weight: num(set.weight),
       reps: num(set.reps),
       rpe: set.rpe == null || set.rpe === '' ? null : num(set.rpe),
+      done: !!set.done,
     };
     ex.sets.push(newSet);
     persist();
@@ -185,6 +186,7 @@
     if ('weight' in patch) set.weight = num(patch.weight);
     if ('reps' in patch) set.reps = num(patch.reps);
     if ('rpe' in patch) set.rpe = patch.rpe == null || patch.rpe === '' ? null : num(patch.rpe);
+    if ('done' in patch) set.done = !!patch.done;
     persist();
     return set;
   }
@@ -232,6 +234,27 @@
     }
     return Array.from(seen.entries())
       .sort((a, b) => (a[1] < b[1] ? 1 : -1))
+      .map((e) => e[0]);
+  }
+
+  // Names that actually have logged sets, most recent first. Trends can only
+  // chart these, so the picker is built from this list rather than every name
+  // that has ever been added to a session.
+  function exerciseNamesWithData() {
+    const seen = new Map();
+    for (const s of state.sessions) {
+      for (const ex of s.exercises) {
+        if (!ex.sets.length) continue;
+        const key = ex.name.trim();
+        if (!key) continue;
+        let cur = seen.get(key);
+        if (!cur) { cur = { last: s.date, n: 0 }; seen.set(key, cur); }
+        cur.n++;
+        if (s.date > cur.last) cur.last = s.date;
+      }
+    }
+    return Array.from(seen.entries())
+      .sort((a, b) => (a[1].last < b[1].last ? 1 : a[1].last > b[1].last ? -1 : b[1].n - a[1].n))
       .map((e) => e[0]);
   }
 
@@ -325,6 +348,22 @@
     return { sessions, totalSets, totalVolume: round(totalVolume), exercises: exerciseNames().length };
   }
 
+  // Roll-up for a single session, used by the Log view header.
+  function sessionStats(session) {
+    let sets = 0, done = 0, volume = 0;
+    for (const ex of (session ? session.exercises : [])) {
+      for (const s of ex.sets) {
+        sets++;
+        if (s.done) done++;
+        volume += s.weight * s.reps;
+      }
+    }
+    return {
+      exercises: session ? session.exercises.length : 0,
+      sets, done, volume: round(volume),
+    };
+  }
+
   // ---- import / export ----
   function exportJSON() {
     return JSON.stringify(state, null, 2);
@@ -410,7 +449,8 @@
     addExercise, renameExercise, deleteExercise, findExercise,
     addSet, updateSet, deleteSet,
     getBodyweights, logBodyweight, deleteBodyweight,
-    exerciseNames, exerciseHistory, personalRecords, lastPerformance, estimate1RM, summary,
+    exerciseNames, exerciseNamesWithData, exerciseHistory, personalRecords, lastPerformance,
+    estimate1RM, summary, sessionStats,
     exportJSON, importJSON, clearAll,
     onChange, getUpdatedAt, applyRemote,
   };
