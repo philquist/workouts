@@ -2462,50 +2462,191 @@
 
 ## Week 9
 
-### Monday - * *Wave Loading - Day 3, Week 4* *
+### Monday - Wave Loading - Day 3, Week 4
 
 **Warmup:**
-- [ ] * CARs x 3-5ea Lateral Beast Walk x 5ea Lateral Step Up x 5ea x2 *A1) MB Chest Pass* 3x8 *FAST *A2) Box Jump* 3x5 *Record Box height *B) BB Back Squat*
-- [ ] Instructions: - Week 1 - Utilize (A1) 7 rep number from last block as a starting point for the first set - Increase loads by 3-7% within each set of the Wave - The first set of the 2nd wave (d) should be performed at the same weight as the 2nd set of the first wave (b) Warmup Sets: 2x10 @ Working Sets: Wave 1
-- [ ] 1x6 @
-- [ ] 1x4 @
-- [ ] 1x2 @ Wave 2
-- [ ] 1x6 @
-- [ ] 1x4 @
-- [ ] 1x2 @ *2/0/X/0 *90s rest between sets *RPE 8 *C1) Pull Up* 4x6 *2/0/X/0 *Sub: Lat Pulldown *90s Rest *Add load as needed to make this rep range appropriate *RPE 8 *C2) DB Incline Bench Press* 4x6 @ *2/0/X/0 *90s Rest *RPE 8 *D1) Hamstring Curls* 3x15 @ *2/0/X/0 *No Rest *Sorinex Roller or sliders *D2) Cable Crunch* 3x15 @
-- [ ] Sub: GHD Situp *2/0/X/0 *No Rest *D3) EZ Bar Bicep Curl* 3x15 *Sub: DB/BB Bicep Curl *2/0/X/0 *No Rest *Cooldown: * 90/90 Belly Breathing - 2:00 *
+- [ ] CARs x 3-5ea Lateral Beast Walk x 5ea Lateral Step Up x 5ea x2
+
+**A1) MB Chest Pass 3x8 *FAST**
+| Set | Weight | Reps | Notes |
+|:-----|:--------|:------|:-------|
+| 1 | |  |  |
+| 2 | |  |  |
+| 3 | |  |  |
+
+**A2) Box Jump 3x5 *Record Box height**
+| Set | Weight | Reps | Notes |
+|:-----|:--------|:------|:-------|
+| 1 | |  |  |
+| 2 | |  |  |
+| 3 | |  |  |
+
+**B) BB Back Squat**
+| Set | Weight | Reps | Notes |
+|:-----|:--------|:------|:-------|
+| 1 | |  |  |
+| 2 | |  |  |
+| 3 | |  |  |
+*Instructions: - Week 1 - Utilize (A1) 7 rep number from last block as a starting point for the first set - Increase loads by 3-7% within each set of the Wave - The first set of the 2nd wave (d) should be performed at the same weight as the 2nd set of the first wave (b) Warmup Sets: 2x10 @ Working Sets: Wave 1*
+*a) 1x6 @*
+*b) 1x4 @*
+*c) 1x2 @ Wave 2*
+*d) 1x6 @*
+*e) 1x4 @*
+*f) 1x2 @ *2/0/X/0 *90s rest between sets *RPE 8*
+
+**C1) Pull Up 4x6** - 2/0/X/0
+| Set | Weight | Reps | Notes |
+|:-----|:--------|:------|:-------|
+| 1 | |  |  |
+| 2 | |  |  |
+| 3 | |  |  |
+| 4 | |  |  |
+
+**C2) DB Incline Bench Press 4x6** - 2/0/X/0
+| Set | Weight | Reps | Notes |
+|:-----|:--------|:------|:-------|
+| 1 | |  |  |
+| 2 | |  |  |
+| 3 | |  |  |
+| 4 | |  |  |
+
+**D1) Hamstring Curls 3x15** - 2/0/X/0
+| Set | Weight | Reps | Notes |
+|:-----|:--------|:------|:-------|
+| 1 | |  |  |
+| 2 | |  |  |
+| 3 | |  |  |
+
+**D2) Cable Crunch 3x15**
+| Set | Weight | Reps | Notes |
+|:-----|:--------|:------|:-------|
+| 1 | |  |  |
+| 2 | |  |  |
+| 3 | |  |  |
+*Sub: GHD Situp *2/0/X/0 *No Rest*
+
+**D3) EZ Bar Bicep Curl 3x15 *Sub: DB/BB Bicep Curl** - 2/0/X/0
+| Set | Weight | Reps | Notes |
+|:-----|:--------|:------|:-------|
+| 1 | |  |  |
+| 2 | |  |  |
+| 3 | |  |  |
+
+**Cooldown:**
+- [ ] 90/90 Belly Breathing - 2:00
 
 ---
 
-### Tuesday - * *Bless Your Heart & Lungs* *, Week 9
+### Tuesday - Bless Your Heart & Lungs, Week 9
 
 **Warmup:**
-- [ ] *
-- [ ] Spine, Shoulder, Hip CARs x5e *A) Bless Your Heart & Lungs*
-- [ ] Instructions: - Subtract 15-20% off avg. power numbers from most recent V02 test and utilize that wattage as a target goal to pace all 4:00 work periods. - Wattbike, Echo Bike, Rower & Skierg are ideal implements but treadmill can be used as well - Track avg. power, cals, distance. - Utilize progressive overload from week to week by trying to increase avg. work performed. 5:00 Warm Up 1) 4:00 Work - 4:00 Rest 2) 4:00 Work - 4:00 Rest 3) 4:00 Work - 4:00 Rest 4) 4:00 Work - 4:00 Rest 5) 4:00 Work - 4:00 Rest *
+- [ ] Spine, Shoulder, Hip CARs x5e
+
+**A) Bless Your Heart & Lungs**
+| Set | Weight | Reps | Notes |
+|:-----|:--------|:------|:-------|
+| 1 | |  |  |
+| 2 | |  |  |
+| 3 | |  |  |
+*Instructions: - Subtract 15-20% off avg. power numbers from most recent V02 test and utilize that wattage as a target goal to pace all 4:00 work periods. - Wattbike, Echo Bike, Rower & Skierg are ideal implements but treadmill can be used as well - Track avg. power, cals, distance. - Utilize progressive overload from week to week by trying to increase avg. work performed. 5:00 Warm Up 1) 4:00 Work - 4:00 Rest 2) 4:00 Work - 4:00 Rest 3) 4:00 Work - 4:00 Rest 4) 4:00 Work - 4:00 Rest 5) 4:00 Work - 4:00 Rest*
 
 ---
 
-### Wednesday - * *Wave Loading - Day 2, Week 4* *
+### Wednesday - Wave Loading - Day 2, Week 4
 
 **Warmup:**
-- [ ] * CARs x 3-5ea High Plank to Down Dog x 8 1/2 TGD x 3ea x2 *A1) MB OH Slam* 3x8 @ *FAST *A2) Sprint* 3x10s *Woodway - Dynamic Braking *Incline 12 *Max Effort - Record Max MPH *B) BB Bench Press*
-- [ ] Instructions: - Week 1 - Utilize (A1) 7 rep number from last block as a starting point for the first set - Increase loads by 3-7% within each set of the Wave - The first set of the 2nd wave (d) should be performed at the same weight as the 2nd set of the first wave (b) Warmup Sets: 2x10 @ Working Sets: Wave 1
-- [ ] 1x6 @
-- [ ] 1x4 @
-- [ ] 1x2 @ Wave 2
-- [ ] 1x6 @
-- [ ] 1x4 @
-- [ ] 1x2 @ *2/0/X/0 *90s rest between sets *RPE 8 *C1) SL RDL * 4x6ea @ *3/0/X/0 *90s Rest *RPE 8 *C2) Split Squat - Poliquin* 4x6ea @ *3/0/X/0 *90s Rest *RPE 8 *D1) Seated Cable Lat Pulldown* 3x15 @ *2/0/X/0 *No Rest *D2) BS Keiser Rotational Chop* 3x15ea @ *2/0/X/0 *No Rest *D3) SA Cable Lateral Raise* 3x15ea @ *2/0/X/0 *No Rest *Cooldown: * 90/90 Belly Breathing - 2:00 *
+- [ ] CARs x 3-5ea High Plank to Down Dog x 8 1/2 TGD x 3ea x2
+
+**A1) MB OH Slam 3x8 @ *FAST**
+| Set | Weight | Reps | Notes |
+|:-----|:--------|:------|:-------|
+| 1 | |  |  |
+| 2 | |  |  |
+| 3 | |  |  |
+
+**A2) Sprint 3x10s *Woodway - Dynamic Braking *Incline 12 *Max Effort - Record Max MPH**
+| Set | Weight | Reps | Notes |
+|:-----|:--------|:------|:-------|
+| 1 | |  |  |
+| 2 | |  |  |
+| 3 | |  |  |
+
+**B) BB Bench Press**
+| Set | Weight | Reps | Notes |
+|:-----|:--------|:------|:-------|
+| 1 | |  |  |
+| 2 | |  |  |
+| 3 | |  |  |
+*Instructions: - Week 1 - Utilize (A1) 7 rep number from last block as a starting point for the first set - Increase loads by 3-7% within each set of the Wave - The first set of the 2nd wave (d) should be performed at the same weight as the 2nd set of the first wave (b) Warmup Sets: 2x10 @ Working Sets: Wave 1*
+*a) 1x6 @*
+*b) 1x4 @*
+*c) 1x2 @ Wave 2*
+*d) 1x6 @*
+*e) 1x4 @*
+*f) 1x2 @ *2/0/X/0 *90s rest between sets *RPE 8*
+
+**C1) SL RDL 4x6ea** - 3/0/X/0
+| Set | Weight | Reps | Notes |
+|:-----|:--------|:------|:-------|
+| 1 | |  |  |
+| 2 | |  |  |
+| 3 | |  |  |
+| 4 | |  |  |
+
+**C2) Split Squat - Poliquin 4x6ea** - 3/0/X/0
+| Set | Weight | Reps | Notes |
+|:-----|:--------|:------|:-------|
+| 1 | |  |  |
+| 2 | |  |  |
+| 3 | |  |  |
+| 4 | |  |  |
+
+**D1) Seated Cable Lat Pulldown 3x15** - 2/0/X/0
+| Set | Weight | Reps | Notes |
+|:-----|:--------|:------|:-------|
+| 1 | |  |  |
+| 2 | |  |  |
+| 3 | |  |  |
+
+**D2) BS Keiser Rotational Chop 3x15ea** - 2/0/X/0
+| Set | Weight | Reps | Notes |
+|:-----|:--------|:------|:-------|
+| 1 | |  |  |
+| 2 | |  |  |
+| 3 | |  |  |
+
+**D3) SA Cable Lateral Raise 3x15ea** - 2/0/X/0
+| Set | Weight | Reps | Notes |
+|:-----|:--------|:------|:-------|
+| 1 | |  |  |
+| 2 | |  |  |
+| 3 | |  |  |
+
+**Cooldown:**
+- [ ] 90/90 Belly Breathing - 2:00
 
 ---
 
-### Thursday - * *Sandbagging* *, Week 9
+### Thursday - Sandbagging, Week 9
 
 **Warmup:**
-- [ ] *
-- [ ] Spine, Shoulder, Hip CARs x5e *A) Targeted Mobility* Choose (1-2) of the following: - Full body CARs x3e - Hip IR PAILs/RAILs 2x :10e @ 75-100% - Hip ER PAILs/RAILs 2x :10e @ 75-100% - Shoulder ER PAILs/RAILs 2x :10e @ 75-100% - Shoulder IR PAILs/RAILs 2x :10e @ 75-100% *B) Sandbagging*
-- [ ] Instructions: - Perfom the following exercises in a circuit for a 30min AMRAP - Maintain QUALITY mechanics and move through the circuit at moderate pace - Utilize nasal breathing to govern pace
+- [ ] Spine, Shoulder, Hip CARs x5e
+
+**A) Targeted Mobility Choose (1-2) of the following: - Full body CARs x3e - Hip IR PAILs/RAILs 2x :10e @ 75-100% - Hip ER PAILs/RAILs 2x :10e @ 75-100% - Shoulder ER PAILs/RAILs 2x :10e @ 75-100% - Shoulder IR PAILs/RAILs 2x :10e @ 75-100%**
+| Set | Weight | Reps | Notes |
+|:-----|:--------|:------|:-------|
+| 1 | |  |  |
+| 2 | |  |  |
+| 3 | |  |  |
+
+**B) Sandbagging**
+| Set | Weight | Reps | Notes |
+|:-----|:--------|:------|:-------|
+| 1 | |  |  |
+| 2 | |  |  |
+| 3 | |  |  |
+*Instructions: - Perfom the following exercises in a circuit for a 30min AMRAP - Maintain QUALITY mechanics and move through the circuit at moderate pace - Utilize nasal breathing to govern pace*
 
 **A1) Sandbag Clean x 10**
 | Set | Weight | Reps | Notes |
@@ -2535,7 +2676,14 @@
 | 2 | |  |  |
 | 3 | |  |  |
 
-**A5) Sanbag Bentover Row x 10 *C) Regeneration* Choose (1-2) modalities and execute for 10:00-20:00 at the end of the session: - IR Sauna - Cold Plunge - Contrast Protocol (see coach) - Mobility Flow (see coach) - Meditation (see coach) - Therabody Leggings - Targeted Static Stretching (see coach) - Put down the phone - Nap or sit still and quiet - Go outside in the sunshine Download for guided meditations: https://insighttimer.com/ ***
+**A5) Sanbag Bentover Row x 10**
+| Set | Weight | Reps | Notes |
+|:-----|:--------|:------|:-------|
+| 1 | |  |  |
+| 2 | |  |  |
+| 3 | |  |  |
+
+**C) Regeneration Choose (1-2) modalities and execute for 10:00-20:00 at the end of the session: - IR Sauna - Cold Plunge - Contrast Protocol (see coach) - Mobility Flow (see coach) - Meditation (see coach) - Therabody Leggings - Targeted Static Stretching (see coach) - Put down the phone - Nap or sit still and quiet - Go outside in the sunshine Download for guided meditations: https://insighttimer.com/**
 | Set | Weight | Reps | Notes |
 |:-----|:--------|:------|:-------|
 | 1 | |  |  |
@@ -2544,26 +2692,100 @@
 
 ---
 
-### Friday - * *Wave Loading - Day 1, Week 4* *
+### Friday - Wave Loading - Day 1, Week 4
 
 **Warmup:**
-- [ ] * CARs x 3-5ea Supine Leg Crossover x 5ea 1/2 TGU x 3ea x2 *A1) MB Rotary Toss* 3x6ea *FAST *A2) Broad Jump* 3x3 *Utilize turf hash marks to record approximate distance. *B) Trap Bar Deadlift*
-- [ ] Instructions: - Week 1 - Utilize (A1) 7 rep number from last block as a starting point for the first set - Increase loads by 3-7% within each set of the Wave - The first set of the 2nd wave (d) should be performed at the same weight as the 2nd set of the first wave (b) Warmup Sets: 2x10 @ Working Sets: Wave 1
-- [ ] 1x6 @
-- [ ] 1x4 @
-- [ ] 1x2 @ Wave 2
-- [ ] 1x6 @
-- [ ] 1x4 @
-- [ ] 1x2 @ *2/0/X/0 *90s rest between sets *RPE 8 *C1) DB OH Press* 4x6 @ *2/0/X/0 *Sub: Viking Press *90s Rest *RPE 8 *C2) DB Chest Supported Row* 4x6 @ *2/0/X/0 *Sub: Cable Chest Supported Row *90s Rest *Utilize Bulldog pad or low incline bench *RPE 8 *D1) Leg Extension Machine* 3x15 @ *2/0/X/0 *No Rest *D2) Hanging Reverse Crunch* 3x15 *2/0/X/0 *No Rest *D3) OH Cable Tricep Extension* 3x15 @ *2/0/X/0 *No Rest *Cooldown: * 90/90 Belly Breathing - 2:00 *
+- [ ] CARs x 3-5ea Supine Leg Crossover x 5ea 1/2 TGU x 3ea x2
+
+**A1) MB Rotary Toss 3x6ea *FAST**
+| Set | Weight | Reps | Notes |
+|:-----|:--------|:------|:-------|
+| 1 | |  |  |
+| 2 | |  |  |
+| 3 | |  |  |
+
+**A2) Broad Jump 3x3 *Utilize turf hash marks to record approximate distance.**
+| Set | Weight | Reps | Notes |
+|:-----|:--------|:------|:-------|
+| 1 | |  |  |
+| 2 | |  |  |
+| 3 | |  |  |
+
+**B) Trap Bar Deadlift**
+| Set | Weight | Reps | Notes |
+|:-----|:--------|:------|:-------|
+| 1 | |  |  |
+| 2 | |  |  |
+| 3 | |  |  |
+*Instructions: - Week 1 - Utilize (A1) 7 rep number from last block as a starting point for the first set - Increase loads by 3-7% within each set of the Wave - The first set of the 2nd wave (d) should be performed at the same weight as the 2nd set of the first wave (b) Warmup Sets: 2x10 @ Working Sets: Wave 1*
+*a) 1x6 @*
+*b) 1x4 @*
+*c) 1x2 @ Wave 2*
+*d) 1x6 @*
+*e) 1x4 @*
+*f) 1x2 @ *2/0/X/0 *90s rest between sets *RPE 8*
+
+**C1) DB OH Press 4x6** - 2/0/X/0
+| Set | Weight | Reps | Notes |
+|:-----|:--------|:------|:-------|
+| 1 | |  |  |
+| 2 | |  |  |
+| 3 | |  |  |
+| 4 | |  |  |
+
+**C2) DB Chest Supported Row 4x6** - 2/0/X/0
+| Set | Weight | Reps | Notes |
+|:-----|:--------|:------|:-------|
+| 1 | |  |  |
+| 2 | |  |  |
+| 3 | |  |  |
+| 4 | |  |  |
+
+**D1) Leg Extension Machine 3x15** - 2/0/X/0
+| Set | Weight | Reps | Notes |
+|:-----|:--------|:------|:-------|
+| 1 | |  |  |
+| 2 | |  |  |
+| 3 | |  |  |
+
+**D2) Hanging Reverse Crunch 3x15** - 2/0/X/0
+| Set | Weight | Reps | Notes |
+|:-----|:--------|:------|:-------|
+| 1 | |  |  |
+| 2 | |  |  |
+| 3 | |  |  |
+
+**D3) OH Cable Tricep Extension 3x15** - 2/0/X/0
+| Set | Weight | Reps | Notes |
+|:-----|:--------|:------|:-------|
+| 1 | |  |  |
+| 2 | |  |  |
+| 3 | |  |  |
+
+**Cooldown:**
+- [ ] 90/90 Belly Breathing - 2:00
 
 ---
 
-### Saturday - * *Hold Your Horses* *, Week 9
+### Saturday - Hold Your Horses, Week 9
 
 **Warmup:**
-- [ ] *
-- [ ] Spine, Shoulder, Hip CARs x5e *A) Hold Your Horses*
-- [ ] Instructions: - Select any single machine or mode - Maintain "talking pace" or nasal breathing Z1-2 HR, or an RPE of ~4 45:00 - 60:00 steady state OR ATTEND SATURDAY CONDITIONING CLASS *B) Regeneration* Choose (1-2) modalities and execute for 10:00-20:00 at the end of the session: - IR Sauna - Cold Plunge - Contrast Protocol (see coach) - Mobility Flow (see coach) - Meditation (see coach) - Therabody Leggings - Targeted Static Stretching (see coach) - Put down the phone - Nap or sit still and quiet - Go outside in the sunshine Download for guided meditations: https://insighttimer.com/
+- [ ] Spine, Shoulder, Hip CARs x5e
+
+**A) Hold Your Horses**
+| Set | Weight | Reps | Notes |
+|:-----|:--------|:------|:-------|
+| 1 | |  |  |
+| 2 | |  |  |
+| 3 | |  |  |
+*Instructions: - Select any single machine or mode - Maintain "talking pace" or nasal breathing Z1-2 HR, or an RPE of ~4 45:00 - 60:00 steady state OR ATTEND SATURDAY CONDITIONING CLASS*
+
+**B) Regeneration Choose (1-2) modalities and execute for 10:00-20:00 at the end of the session: - IR Sauna - Cold Plunge - Contrast Protocol (see coach) - Mobility Flow (see coach) - Meditation (see coach) - Therabody Leggings - Targeted Static Stretching (see coach) - Put down the phone - Nap or sit still and quiet - Go outside in the sunshine Download for guided meditations: https://insighttimer.com/**
+| Set | Weight | Reps | Notes |
+|:-----|:--------|:------|:-------|
+| 1 | |  |  |
+| 2 | |  |  |
+| 3 | |  |  |
 
 ---
 
